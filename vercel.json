@@ -1,0 +1,36 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/es",
+      "destination": "/es/inicio",
+      "permanent": true
+    },
+    {
+      "source": "/es/",
+      "destination": "/es/inicio",
+      "permanent": true
+    },
+    {
+      "source": "/en",
+      "destination": "/en/homepage",
+      "permanent": true
+    },
+    {
+      "source": "/en/",
+      "destination": "/en/homepage",
+      "permanent": true
+    },
+    {
+      "source": "/fr",
+      "destination": "/fr/debut",
+      "permanent": true
+    },
+    {
+      "source": "/fr/",
+      "destination": "/fr/debut",
+      "permanent": true
+    }
+  ]
+}
